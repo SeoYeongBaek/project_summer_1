@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Diabetes Prediction Model</title>
+    <meta charset="UTF-8">
+  </head>
+  <body>
+    <a href="{{ url_for('static', filename='info/model_info.html') }}" style="text-decoration: none; color:black;">
+      <h1>Diabetes Prediction Model</h1>
+    </a>
+
+    <h3>Please Enter your data</h3>
+
+    <form method="post">
+      <p>
+        <a href="{{ url_for('static', filename='info/gender_info.html') }}" style="text-decoration: none; color:black;">gender</a>
+        <select name="gender">
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+        </select>
+      </p>
+
+      <p>
+        <a href="{{ url_for('static', filename='info/age_info.html') }}" style="text-decoration: none; color:black;">age</a>
+        <input type="number" name="age" style="width: 100px;">
+      </p>
+
+      <p>
+        <a href="{{ url_for('static', filename='info/hypertension_info.html') }}" style="text-decoration: none; color:black;">hypertension</a>
+        <select name="hypertension">
+          <option value="0">0</option>
+          <option value="1">1</option>
+        </select>
+      </p>
+
+      <p>
+        <a href="{{ url_for('static', filename='info/heart_disease_info.html') }}" style="text-decoration: none; color:black;">heart disease</a>
+        <select name="heart_disease">
+          <option value="0">0</option>
+          <option value="1">1</option>
+        </select>
+      </p>
+
+      <p>
+        <a href="{{ url_for('static', filename='info/smoking_history_info.html') }}" style="text-decoration: none; color:black;">smoking history</a>
+        <select name="smoking_history">
+          <!-- 서버측 smoking_map과 값(띄어쓰기/대소문자) 꼭 동일! -->
+          <option value="never">never</option>
+          <option value="No Info">No Info</option>
+          <option value="former">former</option>
+          <option value="current">current</option>
+          <option value="not current">not current</option>
+          <option value="ever">ever</option>
+        </select>
+      </p>
+
+      <p>
+        <a href="{{ url_for('static', filename='info/bmi_info.html') }}" style="text-decoration: none; color:black;">bmi</a>
+        <input type="number" step="any" name="bmi" style="width: 100px;">
+      </p>
+
+      <p>
+        <a href="{{ url_for('static', filename='info/hba1c_level_info.html') }}" style="text-decoration: none; color:black;">HbA1C level</a>
+        <input type="number" step="any" name="HbA1C_level" style="width: 100px;">
+      </p>
+
+      <p>
+        <a href="{{ url_for('static', filename='info/blood_glucose_level_info.html') }}" style="text-decoration: none; color:black;">blood glucose level</a>
+        <input type="number" step="any" name="blood_glucose_level" style="width: 100px;">
+      </p>
+
+      <input type="submit" value="Predict">
+    </form>
+
+    <footer>
+      <button onclick="location.href='{{ url_for('static', filename='info/do_not_click.html') }}'">
+        Do Not Click
+      </button>
+    </footer>
+  </body>
+</html>
